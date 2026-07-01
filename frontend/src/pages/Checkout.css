@@ -1,0 +1,5 @@
+.checkout-container {
+  max-width: 520px;
+  margin: 0 auto;
+}
+.checkout-card h1 { margin-bottom: 1.5rem; }
